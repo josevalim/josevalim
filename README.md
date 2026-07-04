@@ -1,6 +1,6 @@
 Hi, I’m José Valim 👋
 
-I'm the creator of the [Elixir programming language](https://elixir-lang.org/), a speaker, writer, and open-source contributor. I enjoy both teaching and learning, which has led me to work on areas such as language design, web development, concurrent and distributed systems, machine learning, and type systems.
+I'm the creator of the [Elixir programming language](https://elixir-lang.org/), a speaker, writer, and open-source contributor. I enjoy both teaching and learning, which has led me to work on areas such as language design, web development, concurrent and distributed systems, domain specific languages, machine learning, and type systems.
 
 Today I lead a small team at [Dashbit](https://dashbit.co), where we focus on sustainable open-source development and help companies adopt and run Elixir in production. Previously, I co-founded Plataformatec, a Brazilian consultancy acquired by Nubank. I'm also a technical advisor to a few companies, from early-stage startups to unicorns.
 
